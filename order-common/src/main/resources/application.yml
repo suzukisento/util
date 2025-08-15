@@ -1,0 +1,14 @@
+minio:
+  # 配置MinIO客户端连接参数
+  #
+  # endpoint: MinIO服务地址和端口
+  # accessKey: 访问密钥，用于身份验证
+  # secretKey: 秘密密钥，用于身份验证
+  # bucket: 存储桶名称，用于文件存储的容器
+  #
+  # 该配置用于连接到MinIO对象存储服务，提供文件上传下载等操作所需的基础连接信息
+
+    endpoint: http://192.168.1.6:9000
+    accessKey:
+    secretKey:
+    bucket: order-system
