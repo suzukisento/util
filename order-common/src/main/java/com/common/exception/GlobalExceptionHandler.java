@@ -1,8 +1,8 @@
-package exception;
+package com.common.exception;
 
 import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
-import result.R;
+import com.common.result.R;
 
 @RestControllerAdvice
 public class GlobalExceptionHandler {

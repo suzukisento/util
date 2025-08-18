@@ -1,4 +1,4 @@
-package constant;
+package com.common.constant;
 
 public class RoleConstant {
     public static final String ADMIN = "admin";

@@ -1,4 +1,4 @@
-package result;
+package com.common.result;
 
 
 import lombok.AllArgsConstructor;
